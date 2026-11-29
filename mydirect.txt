@@ -1,10 +1,10 @@
 payload:
-  - DOMAIN-KEYWORD,tving
+  - DOMAIN-SUFFIX,tving.com
   - DOMAIN-KEYWORD,wavve
-  - DOMAIN-KEYWORD,kbs
-  - DOMAIN-KEYWORD,ebs
-  - DOMAIN-KEYWORD,cloudfront
-  - DOMAIN-KEYWORD,akamaized
+  - DOMAIN-SUFFIX,kbs.co.kr
+  - DOMAIN-SUFFIX,ebs.co.kr
+  - DOMAIN-SUFFIX,cloudfront.net
+  - DOMAIN-SUFFIX,akamaized.net
   - DOMAIN-KEYWORD,cdn82
   - DOMAIN-KEYWORD,imgtu
   - DOMAIN-KEYWORD,daum
