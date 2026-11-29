@@ -17,3 +17,6 @@ payload:
   - DOMAIN-SUFFIX,uplus.co.kr
   - DOMAIN-SUFFIX,760515.xyz
   - DOMAIN-SUFFIX,tplinkdns.com
+  - DOMAIN-SUFFIX,amagi.tv
+  - DOMAIN-SUFFIX,i234.me
+  - DOMAIN-SUFFIX,jmp2.uk
