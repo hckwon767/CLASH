@@ -20,3 +20,4 @@ payload:
   - DOMAIN-SUFFIX,amagi.tv
   - DOMAIN-SUFFIX,i234.me
   - DOMAIN-SUFFIX,jmp2.uk
+  - DOMAIN-SUFFIX,amazonaws.com
