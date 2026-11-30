@@ -1,36 +1,36 @@
 payload:
   # 기존 작성 목록
-  - DOMAIN-SUFFIX,igamecj.com
-  - DOMAIN-SUFFIX,kakao.com
+  - DOMAIN-KEYWORD,igamecj
+  - DOMAIN-KEYWORD,kakao
   - DOMAIN-KEYWORD,goodfone
-  - DOMAIN-SUFFIX,roblox.com
-  - DOMAIN-SUFFIX,rbxcdn.com
+  - DOMAIN-KEYWORD,roblox
+  - DOMAIN-KEYWORD,rbxcdn
   - DOMAIN-KEYWORD,appsflyersdk
-  - DOMAIN-SUFFIX,toss.im
-  - DOMAIN-SUFFIX,tossinvest.com
-  - DOMAIN-SUFFIX,tossbank.com
-  - DOMAIN-SUFFIX,karrotmarket.com
+  - DOMAIN-KEYWORD,toss
+  - DOMAIN-KEYWORD,tossinvest
+  - DOMAIN-KEYWORD,tossbank
+  - DOMAIN-KEYWORD,karrotmarket
   - DOMAIN-KEYWORD,gcp-karroter
   - DOMAIN-KEYWORD,karrotwebview
 
   # 쇼핑 / 결제
-  - DOMAIN-SUFFIX,coupang.com
-  - DOMAIN-SUFFIX,coupangcdn.com
-  - DOMAIN-SUFFIX,naver.com
-  - DOMAIN-SUFFIX,naverpay.com
-  - DOMAIN-SUFFIX,payco.com
-  - DOMAIN-SUFFIX,11st.co.kr
-  - DOMAIN-SUFFIX,gmarket.co.kr
+  - DOMAIN-KEYWORD,coupang
+  - DOMAIN-KEYWORD,coupangcdn
+  - DOMAIN-KEYWORD,naver
+  - DOMAIN-KEYWORD,naverpay
+  - DOMAIN-KEYWORD,payco
+  - DOMAIN-KEYWORD,11st
+  - DOMAIN-KEYWORD,gmarket
 
   # 국내 OTT / 스트리밍
-  - DOMAIN-SUFFIX,chzzk.naver.com
-  - DOMAIN-SUFFIX,sooplive.co.kr
+  - DOMAIN-KEYWORD,chzzk
+  - DOMAIN-KEYWORD,sooplive
 
   # 본인인증 / 금융
-  - DOMAIN-SUFFIX,passapp.co.kr
-  - DOMAIN-SUFFIX,kbanknow.com
-  - DOMAIN-SUFFIX,shinhan.com
-  - DOMAIN-SUFFIX,kbstar.com
+  - DOMAIN-KEYWORD,passapp
+  - DOMAIN-KEYWORD,kbanknow
+  - DOMAIN-KEYWORD,shinhan
+  - DOMAIN-KEYWORD,kbstar
 
   # 공공기관 (최상위 도메인)
   - DOMAIN-SUFFIX,go.kr
