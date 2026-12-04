@@ -23,3 +23,4 @@ payload:
   - DOMAIN-SUFFIX,amazonaws.com
   - DOMAIN-SUFFIX,mujilive.com
   - DOMAIN-SUFFIX,ktcdn.co.kr
+  - IP-ASN,9286 
