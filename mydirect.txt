@@ -22,3 +22,4 @@ payload:
   - DOMAIN-SUFFIX,jmp2.uk
   - DOMAIN-SUFFIX,amazonaws.com
   - DOMAIN-SUFFIX,mujilive.com
+  - DOMAIN-SUFFIX,ktcdn.co.kr
