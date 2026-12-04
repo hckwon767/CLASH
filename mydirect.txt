@@ -21,3 +21,4 @@ payload:
   - DOMAIN-SUFFIX,i234.me
   - DOMAIN-SUFFIX,jmp2.uk
   - DOMAIN-SUFFIX,amazonaws.com
+  - DOMAIN-SUFFIX,mujilive.com
