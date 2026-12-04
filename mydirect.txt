@@ -24,4 +24,5 @@ payload:
   - DOMAIN-SUFFIX,mujilive.com
   - DOMAIN-SUFFIX,ktcdn.co.kr
   - DOMAIN-SUFFIX,xn--rgv465a.top
+  - DOMAIN-SUFFIX,ondemandkorea.com
   - IP-ASN,9286 
